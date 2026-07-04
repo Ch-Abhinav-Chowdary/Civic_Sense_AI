@@ -162,10 +162,6 @@ npm run dev
 - Full audit logs
 - Privacy-safe complaint handling
 
-## License
-
-MIT License
-
 ## Team
 
 Built for Imagine Cup competition
